@@ -1,0 +1,338 @@
+header{
+    background-color: antiquewhite;
+    text-align: center;
+    box-shadow: 2px 3px 4px 1px blueviolet ;
+    border-radius: 10%;
+    animation-name: anm1;
+    animation-duration: 10s;
+    animation-iteration-count:infinite ;
+}
+@keyframes anm1{
+    0%{
+        background-color: aqua;
+        box-shadow: 3px 4px 5px 6px;
+    }
+    50%{
+        background-color: brown;
+        box-shadow: 3px 4px 5px 6px;
+    }
+    75%{
+        background-color: yellowgreen;
+        box-shadow: 3px 4px 5px 6px;
+    }
+    100%{
+        background-color: green;
+        box-shadow: 3px 4px 5px 6px;
+    }
+}
+.asd{
+    font-family:vazir;
+    color: black;
+    margin: 1%;
+}
+nav{
+    gap:35px;
+    text-align:center;
+    align-items: center;
+    margin-left: 10%;
+
+}
+nav a{
+    color: yellow;
+    font-family: yekan;
+    margin-right: 10%;
+}
+.dfg:hover{
+    transform: translateY(0px);
+    color: blue;
+}
+h1{
+    color: darkgoldenrod;
+    text-align: center;
+    font-family:shabnam;
+}
+main{
+    margin: 3%;
+    display: flex;
+}
+.main-items{
+    display:flex;
+    flex-direction: row;
+    gap: 3%;
+}
+.div1{
+    width: 40%;
+    background-color: aliceblue;
+    border: 8px solid rgb(89, 0, 255) ;
+    border-radius: 5%;
+}
+.div1 img{
+    width:  96%;
+    height: 150px;
+    border: 5px solid rgb(3, 255, 116);
+    border-radius: 4%;
+}
+h2{
+    text-align: center;
+}
+main h2{
+    color: aqua;
+    font-family: vazir;
+}
+.img:hover{
+    filter: blur(1px);
+    transform: translateY(-5px)
+}
+h3{
+    color: gold;
+    box-shadow:2px 5px 10px 4px orange;
+    text-align: center;
+    border-radius: 10%;
+    background-color: black;
+    font-family: vazir;
+    font-size:large;
+    border: 5px gold;
+}
+h3:hover{
+    color: orange;
+    transform: translateY(-5px);
+}
+.iop{
+    color: red;
+}
+li{
+    color: rgb(161, 25, 25);
+    font-size: medium;
+    font-family:vazir;
+    margin-right: 5%;
+}
+.sgh{
+    color: gold;
+    box-shadow:2px 5px 10px 4px orange;
+    text-align: center;
+    border-radius: 10%;
+    background-color: black;
+    font-family: vazir;
+    font-size:large;
+    border: 5px gold;
+    margin-right: 35%;
+}
+.img1:hover{
+    filter: blur(1px);
+    transform: translateY(-5px);
+}
+p{
+    color: darkcyan;
+    margin-right: 2%;
+}
+.ert{
+    color: green;
+    font-size: medium;
+}
+.abs{
+    display: flex;
+    flex-direction: row;
+    background-color: maroon;
+    text-align: right;
+    font-size: medium;
+    border-radius: 1%;
+}
+.abut1{
+    font-family: shabnam;
+    flex-direction: column;
+    display: flex;
+    width: 20%;
+    margin-right: 9%;
+}
+.abut2{
+    font-family: shabnam;
+    flex-direction: column;
+    display: flex;
+    width: 20%;
+    margin-right: 10%;
+}
+.abut3{
+    font-family: shabnam;
+    flex-direction: column;
+    display: flex;
+    width: 30%;
+    margin-right: 10%;
+}
+.vgy{
+    margin-right: 30%;
+    color: #a1aa1d;
+}
+li{
+    color: rgb(190, 179, 12);;
+    font-size: medium;
+    font-family:vazir;
+    margin-right: 4%;
+}
+.mzq{
+    color: crimson;
+    font-family: vazir;
+    font-size: 1rem;
+}
+.vgt{
+    font-size: 0.9rem;
+    margin-bottom: 1%;
+}
+.sdf{
+    text-align: center;
+    color: darkorange;
+    font-family: vazir;
+    background-color: darkblue;
+    margin-top: -25px;
+}
+.cde{
+    text-align: center;
+}
+.abs p:hover{
+    transform: translateY(5px);
+}
+.cvb:hover{
+    color: red;
+    transform: translateY(-2px);
+}
+.mzq:hover{
+    transform: translateY(-5px);
+    color: rgb(12, 128, 74);
+}
+.bnm{
+    margin-right: 5%;
+    color: #a1aa1d;
+}
+.vgy{
+    margin-right: 5%;
+    color: #a1aa1d;
+}
+.xdr{
+    margin-right: 5%;
+    color: #a1aa1d;
+}
+.qpl{
+    margin-top: 2%;
+}
+.plm{
+    margin-top: 3%;
+}
+p{
+    color: aqua;
+    font-family: vazir;
+    margin-right: 1%;
+    font-size: large;
+    font-size: 0.9rem;
+}
+@media (max-width:500px){
+    nav{
+       gap: 25px;
+       text-align: center;
+       font-size: 0.9rem;
+       margin-left: 8%;
+    }
+    nav a{
+       color: yellow;
+       font-family: yekan;
+       margin-right: 5%;
+    }
+    .main-items{
+       display: flex;
+       flex-direction: row;
+       gap: 2%;
+       margin-right: 3%;
+    }
+    abs{
+        border-radius: 1%;
+    }
+    .bnm{
+        font-size: 1.2rem;
+    }
+    .xdr{
+        font-size: 0.9rem;
+        margin-top: 20%;
+    }
+    .vgy{
+        font-size: 1rem;
+        margin-top: 13%;
+    }
+    .vgt{
+        font-size: 0.6rem;
+        color: mediumspringgreen;
+    }
+    .abut1 p{
+       font-size: 0.7rem;
+       margin-top: -3%;
+    }
+    .abut2 p{
+        font-size: 0.8rem;
+        margin-top: 8%;
+    }
+    .abut3 p{
+        font-size: 0.8rem;
+        margin-top: 5%
+    }
+    .sdf{
+       border-radius: 5%;
+    }
+    .sdf h2{
+       font-size: 1.2rem;
+       color: rgb(243, 247, 3);
+       margin-top: 5%;
+    }
+    .mzq{
+       font-size: 0.8rem;
+    }
+    .div1 img{
+       width: 94%;
+       height: 150px;
+       border: 3px solid rgb(3, 255, 116);
+    }
+    .div2 img{
+       width: 94%;
+       height: 150px;
+       border: 3px solid rgb(3, 255, 116);
+    }
+    .div3 img{
+       width: 94%;
+       height: 150px;
+       border: 3px solid rgb(3, 255, 116);
+    }
+    .div1{
+       width: 60%;
+       background-color: aliceblue;
+       border: 5px solid rgb(89, 0, 255);
+    }
+    .div2{
+       width: 60%;
+       background-color: aliceblue;
+       border: 5px solid rgb(89, 0, 255);
+    }
+    .div3{
+       width: 60%;
+       background-color: aliceblue;
+       border: 5px solid rgb(89, 0, 255); 
+    }
+    .div1 p{
+       color:green;
+       font-size: 0.7rem;
+    }
+    .div2 p{
+       color:green;
+       font-size: 0.7rem;
+    }
+    .div3 p{
+       color:green;
+       font-size: 0.7rem;
+    }
+    li{
+       color: rgb(0, 4, 252);
+       font-size: 0.7rem;
+       font-family:vazir;
+       margin-right: 13%;
+    }
+    main h2{
+       color: firebrick;
+       font-family: vazir;
+       font-size: 1rem;
+    }
+}
